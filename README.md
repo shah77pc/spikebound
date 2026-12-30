@@ -51,6 +51,7 @@ Node.js 24.24.0 was used for the reported results. The code uses only the JavaSc
 node --test hh.test.mjs atlas.test.mjs
 node run.mjs
 node chart.mjs
+node docs/presentation/chart.mjs
 node market-example.mjs
 ```
 
