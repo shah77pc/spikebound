@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc"><title id="title">Measured synthetic spike-boundary reliability atlas</title><desc id="desc">LIF edge-aligned grid event detection misses threshold crossings, exact event localization removes misses. HH has no observed classification disagreement on this grid, but localization reduces latency error.</desc><rect width="100%" height="100%" fill="#0d1522"/>
+<text x="54" y="56" fill="#f3f6fa" font-size="35" font-family="Arial,sans-serif" font-weight="bold" text-anchor="start">Spike Boundary Reliability Atlas</text>
+<text x="54" y="92" fill="#cdd8e7" font-size="19" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">3,024 deterministic synthetic cases  •  714 matched reference configurations  •  first event only</text>
+<rect x="54" y="115" width="18" height="12" fill="#7dd3fc" rx="2"/>
+<text x="80" y="127" fill="#cdd8e7" font-size="16" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">naive-grid</text>
+<rect x="291" y="115" width="18" height="12" fill="#ffb454" rx="2"/>
+<text x="317" y="127" fill="#cdd8e7" font-size="16" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">edge-grid</text>
+<rect x="528" y="115" width="18" height="12" fill="#89e0b1" rx="2"/>
+<text x="554" y="127" fill="#cdd8e7" font-size="16" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">edge-event</text>
+<rect x="48" y="155" width="655" height="460" fill="#121e2d" rx="2"/>
+<text x="72" y="190" fill="#f3f6fa" font-size="23" font-family="Arial,sans-serif" font-weight="bold" text-anchor="start">A  |  LIF missed-spike decisions</text>
+<text x="72" y="219" fill="#cdd8e7" font-size="15" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">Count out of 136 cases per method and timestep</text>
+<path d="M115,546 L645,546" stroke="#354358" fill="none"/>
+<text x="101" y="551" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0</text>
+<path d="M115,491 L645,491" stroke="#354358" fill="none"/>
+<text x="101" y="496" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">4</text>
+<path d="M115,436 L645,436" stroke="#354358" fill="none"/>
+<text x="101" y="441" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">8</text>
+<path d="M115,381 L645,381" stroke="#354358" fill="none"/>
+<text x="101" y="386" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">12</text>
+<path d="M115,326 L645,326" stroke="#354358" fill="none"/>
+<text x="101" y="331" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">16</text>
+<path d="M115,271 L645,271" stroke="#354358" fill="none"/>
+<text x="101" y="276" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">20</text>
+<text x="203" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.025 ms</text>
+<rect x="151" y="544" width="30" height="2" fill="#7dd3fc" rx="2"/>
+<text x="166" y="535" fill="#7dd3fc" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<rect x="188" y="449.75" width="30" height="96.25" fill="#ffb454" rx="2"/>
+<text x="203" y="440.75" fill="#ffb454" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">7</text>
+<rect x="225" y="544" width="30" height="2" fill="#89e0b1" rx="2"/>
+<text x="240" y="535" fill="#89e0b1" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<text x="379" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.05 ms</text>
+<rect x="327" y="544" width="30" height="2" fill="#7dd3fc" rx="2"/>
+<text x="342" y="535" fill="#7dd3fc" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<rect x="364" y="408.5" width="30" height="137.5" fill="#ffb454" rx="2"/>
+<text x="379" y="399.5" fill="#ffb454" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">10</text>
+<rect x="401" y="544" width="30" height="2" fill="#89e0b1" rx="2"/>
+<text x="416" y="535" fill="#89e0b1" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<text x="555" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.1 ms</text>
+<rect x="503" y="544" width="30" height="2" fill="#7dd3fc" rx="2"/>
+<text x="518" y="535" fill="#7dd3fc" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<rect x="540" y="326" width="30" height="220" fill="#ffb454" rx="2"/>
+<text x="555" y="317" fill="#ffb454" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">16</text>
+<rect x="577" y="544" width="30" height="2" fill="#89e0b1" rx="2"/>
+<text x="592" y="535" fill="#89e0b1" font-size="15" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0</text>
+<rect x="721" y="155" width="671" height="460" fill="#121e2d" rx="2"/>
+<text x="745" y="190" fill="#f3f6fa" font-size="23" font-family="Arial,sans-serif" font-weight="bold" text-anchor="start">B  |  HH delivered-onset latency error</text>
+<text x="745" y="219" fill="#cdd8e7" font-size="15" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">Maximum absolute error, conditional on candidate and reference spiking (ms)</text>
+<path d="M790,546 L1330,546" stroke="#354358" fill="none"/>
+<text x="778" y="551" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0.000</text>
+<path d="M790,477.25 L1330,477.25" stroke="#354358" fill="none"/>
+<text x="778" y="482.25" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0.025</text>
+<path d="M790,408.5 L1330,408.5" stroke="#354358" fill="none"/>
+<text x="778" y="413.5" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0.050</text>
+<path d="M790,339.75 L1330,339.75" stroke="#354358" fill="none"/>
+<text x="778" y="344.75" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0.075</text>
+<path d="M790,271 L1330,271" stroke="#354358" fill="none"/>
+<text x="778" y="276" fill="#a6b4c4" font-size="14" font-family="Arial,sans-serif" font-weight="normal" text-anchor="end">0.100</text>
+<text x="880" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.025 ms</text>
+<rect x="828" y="480.6344715259631" width="30" height="65.36552847403692" fill="#7dd3fc" rx="2"/>
+<text x="843" y="471.6344715259631" fill="#7dd3fc" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.024</text>
+<rect x="865" y="477.7821828794679" width="30" height="68.21781712053209" fill="#ffb454" rx="2"/>
+<text x="880" y="468.7821828794679" fill="#ffb454" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.025</text>
+<rect x="902" y="544" width="30" height="2" fill="#89e0b1" rx="2"/>
+<text x="917" y="535" fill="#89e0b1" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.000</text>
+<text x="1060" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.05 ms</text>
+<rect x="1008" y="411.8844715259627" width="30" height="134.1155284740373" fill="#7dd3fc" rx="2"/>
+<text x="1023" y="402.8844715259627" fill="#7dd3fc" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.049</text>
+<rect x="1045" y="409.0321828794681" width="30" height="136.96781712053186" fill="#ffb454" rx="2"/>
+<text x="1060" y="400.0321828794681" fill="#ffb454" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.050</text>
+<rect x="1082" y="543.1300301426355" width="30" height="2.869969857364485" fill="#89e0b1" rx="2"/>
+<text x="1097" y="534.1300301426355" fill="#89e0b1" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.001</text>
+<text x="1240" y="576" fill="#cdd8e7" font-size="17" font-family="Arial,sans-serif" font-weight="normal" text-anchor="middle">0.1 ms</text>
+<rect x="1188" y="274.3844715259632" width="30" height="271.6155284740368" fill="#7dd3fc" rx="2"/>
+<text x="1203" y="265.3844715259632" fill="#7dd3fc" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.099</text>
+<rect x="1225" y="273.90904537347205" width="30" height="272.09095462652795" fill="#ffb454" rx="2"/>
+<text x="1240" y="264.90904537347205" fill="#ffb454" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.099</text>
+<rect x="1262" y="535.0671532707164" width="30" height="10.932846729283629" fill="#89e0b1" rx="2"/>
+<text x="1277" y="526.0671532707164" fill="#89e0b1" font-size="13" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">0.004</text>
+<text x="54" y="662" fill="#f3f6fa" font-size="20" font-family="Arial,sans-serif" font-weight="bold" text-anchor="start">Measured result: edge alignment alone introduced LIF misses at near-pulse-end thresholds.</text>
+<text x="54" y="696" fill="#cdd8e7" font-size="18" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">Exact event localization removed all 33 misses. HH classification was unchanged on this finite grid;</text>
+<text x="54" y="723" fill="#cdd8e7" font-size="18" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">localization improved conditional timing accuracy, not biological realism or a universal numerical guarantee.</text>
+<text x="54" y="782" fill="#a6b4c4" font-size="15" font-family="Arial,sans-serif" font-weight="normal" text-anchor="start">All method × dt results and phase-specific reference outcomes are available in measurements.csv and summary.json.</text>
+</svg>

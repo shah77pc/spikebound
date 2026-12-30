@@ -1,0 +1,674 @@
+{
+  "design": {
+    "models": [
+      "lif",
+      "hh"
+    ],
+    "pulseMs": 4,
+    "observationMs": 18,
+    "dts": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "phases": [
+      0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875
+    ],
+    "methods": [
+      "naive-grid",
+      "edge-grid",
+      "edge-event"
+    ],
+    "amplitudes": {
+      "lif": [
+        0,
+        1,
+        4.3,
+        4.35,
+        4.4,
+        4.45,
+        4.5,
+        4.55,
+        4.56,
+        4.57,
+        4.6,
+        4.65,
+        4.7,
+        4.75,
+        4.8,
+        10,
+        15
+      ],
+      "hh": [
+        0,
+        1,
+        2,
+        2.25,
+        2.5,
+        2.75,
+        3,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.25,
+        4.5,
+        4.75,
+        5,
+        5.25,
+        5.5,
+        5.75,
+        6,
+        6.25,
+        6.5,
+        6.75,
+        7,
+        10,
+        15
+      ]
+    },
+    "referenceDts": [
+      0.003125,
+      0.0015625
+    ],
+    "referenceIntegrator": "RK4 three-eighths rule",
+    "referenceLatencyToleranceMs": 0.01
+  },
+  "totalCases": 3024,
+  "referenceCases": 714,
+  "referenceUnresolved": 0,
+  "referenceMaxFineDifferenceMs": 0.0000030863052100649213,
+  "summaries": [
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "method": "naive-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 0.01017783280952885,
+        "maxAbs": 0.0248107050222508
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 0.021115332809528826,
+        "maxAbs": 0.04668570502225067
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 8.881784197001252e-16
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "method": "edge-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 73,
+        "missed-spike": 7
+      },
+      "deliveredError": {
+        "n": 73,
+        "meanAbs": 0.013023583408356465,
+        "maxAbs": 0.024940505585893558
+      },
+      "intendedError": {
+        "n": 73,
+        "meanAbs": 0.013023583408356465,
+        "maxAbs": 0.024940505585893558
+      },
+      "phaseFlipGroups": 1,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [
+        4.55
+      ],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.021875000000000533
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "method": "edge-event",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 5.340172748447003e-15,
+        "maxAbs": 1.9095836023552692e-14
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 5.340172748447003e-15,
+        "maxAbs": 1.9095836023552692e-14
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 3.3306690738754696e-14
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "method": "naive-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 0.012677832809528644,
+        "maxAbs": 0.046394843421737386
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 0.03455283280952867,
+        "maxAbs": 0.09014484342173712
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 4.440892098500626e-16
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "method": "edge-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 70,
+        "missed-spike": 10
+      },
+      "deliveredError": {
+        "n": 70,
+        "meanAbs": 0.025167183081002527,
+        "maxAbs": 0.049810705022250934
+      },
+      "intendedError": {
+        "n": 70,
+        "meanAbs": 0.025167183081002527,
+        "maxAbs": 0.049810705022250934
+      },
+      "phaseFlipGroups": 2,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [
+        4.55,
+        4.56
+      ],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.04375000000000018
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "method": "edge-event",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 2.814415367424772e-15,
+        "maxAbs": 1.4210854715202004e-14
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 2.814415367424772e-15,
+        "maxAbs": 1.4210854715202004e-14
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 1.7763568394002505e-14
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "method": "naive-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 0.03267783280952883,
+        "maxAbs": 0.07481070502225085
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 0.07642783280952889,
+        "maxAbs": 0.16231070502225076
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 8.881784197001252e-16
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "method": "edge-grid",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 64,
+        "missed-spike": 16
+      },
+      "deliveredError": {
+        "n": 64,
+        "meanAbs": 0.04699614596469631,
+        "maxAbs": 0.09981070502225076
+      },
+      "intendedError": {
+        "n": 64,
+        "meanAbs": 0.04699614596469631,
+        "maxAbs": 0.09981070502225076
+      },
+      "phaseFlipGroups": 3,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [
+        4.55,
+        4.56,
+        4.57
+      ],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.08750000000000036
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "method": "edge-event",
+      "total": 136,
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "deliveredError": {
+        "n": 80,
+        "meanAbs": 2.5507373990762973e-15,
+        "maxAbs": 1.1546319456101628e-14
+      },
+      "intendedError": {
+        "n": 80,
+        "meanAbs": 2.5507373990762973e-15,
+        "maxAbs": 1.1546319456101628e-14
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 17,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 1.3322676295501878e-14
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "method": "naive-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.013693011185684289,
+        "maxAbs": 0.023769283081467973
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.024630511185684278,
+        "maxAbs": 0.04564428296360212
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 8.881784197001252e-16
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "method": "edge-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.01275551157366939,
+        "maxAbs": 0.024806478952920763
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.01275551157366939,
+        "maxAbs": 0.024806478952920763
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.021875000000000533
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "method": "edge-event",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.00014643577869584423,
+        "maxAbs": 0.0002602844882841904
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.00014643577869584423,
+        "maxAbs": 0.0002602844882841904
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.00025203663826611766
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "method": "naive-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.022443010399532635,
+        "maxAbs": 0.04876928308146811
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.04431801039953267,
+        "maxAbs": 0.09251928284112543
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 8.881784197001252e-16
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "method": "edge-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.02619301118412314,
+        "maxAbs": 0.049806478952920674
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.02619301118412314,
+        "maxAbs": 0.049806478952920674
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.04375000000000062
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "method": "edge-event",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.0005569799204228093,
+        "maxAbs": 0.0010436254026779945
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.0005569799204228093,
+        "maxAbs": 0.0010436254026779945
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.0009490728521417413
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "method": "naive-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.044943008789880126,
+        "maxAbs": 0.09876928308146793
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.08869300878988014,
+        "maxAbs": 0.1862692825824197
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 8.881784197001252e-16
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "method": "edge-grid",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.050568010393287385,
+        "maxAbs": 0.09894216531873745
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.050568010393287385,
+        "maxAbs": 0.09894216531873745
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.0875000000000008
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "method": "edge-event",
+      "total": 200,
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "deliveredError": {
+        "n": 160,
+        "meanAbs": 0.0018446990414469136,
+        "maxAbs": 0.003975580628830411
+      },
+      "intendedError": {
+        "n": 160,
+        "meanAbs": 0.0018446990414469136,
+        "maxAbs": 0.003975580628830411
+      },
+      "phaseFlipGroups": 0,
+      "completePhaseGroups": 25,
+      "referencePhaseFlipGroups": 0,
+      "flipAmplitudes": [],
+      "maxResolvedAllSpikePhaseSpreadMs": 0.0041042736175809225
+    }
+  ],
+  "pairs": [
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 7,
+      "tied": 129,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 10,
+      "tied": 126,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 16,
+      "tied": 120,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    }
+  ]
+}

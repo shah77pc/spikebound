@@ -1,0 +1,375 @@
+{
+  "totalCases": 3024,
+  "referenceCases": 714,
+  "referenceUnresolved": 0,
+  "summaries": [
+    {
+      "model": "lif",
+      "dt": 0.025,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.0248107050222508,
+      "maxIntended": 0.04668570502225067
+    },
+    {
+      "model": "lif",
+      "dt": 0.025,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 73,
+        "missed-spike": 7
+      },
+      "flips": 1,
+      "flipAmplitudes": [
+        4.55
+      ],
+      "maxLatency": 0.024940505585893558,
+      "maxIntended": 0.024940505585893558
+    },
+    {
+      "model": "lif",
+      "dt": 0.025,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 1.9095836023552692e-14,
+      "maxIntended": 1.9095836023552692e-14
+    },
+    {
+      "model": "lif",
+      "dt": 0.05,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.046394843421737386,
+      "maxIntended": 0.09014484342173712
+    },
+    {
+      "model": "lif",
+      "dt": 0.05,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 70,
+        "missed-spike": 10
+      },
+      "flips": 2,
+      "flipAmplitudes": [
+        4.55,
+        4.56
+      ],
+      "maxLatency": 0.049810705022250934,
+      "maxIntended": 0.049810705022250934
+    },
+    {
+      "model": "lif",
+      "dt": 0.05,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 1.4210854715202004e-14,
+      "maxIntended": 1.4210854715202004e-14
+    },
+    {
+      "model": "lif",
+      "dt": 0.1,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.07481070502225085,
+      "maxIntended": 0.16231070502225076
+    },
+    {
+      "model": "lif",
+      "dt": 0.1,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 64,
+        "missed-spike": 16
+      },
+      "flips": 3,
+      "flipAmplitudes": [
+        4.55,
+        4.56,
+        4.57
+      ],
+      "maxLatency": 0.09981070502225076,
+      "maxIntended": 0.09981070502225076
+    },
+    {
+      "model": "lif",
+      "dt": 0.1,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 56,
+        "both-spike": 80
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 1.1546319456101628e-14,
+      "maxIntended": 1.1546319456101628e-14
+    },
+    {
+      "model": "hh",
+      "dt": 0.025,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.023769283081467973,
+      "maxIntended": 0.04564428296360212
+    },
+    {
+      "model": "hh",
+      "dt": 0.025,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.024806478952920763,
+      "maxIntended": 0.024806478952920763
+    },
+    {
+      "model": "hh",
+      "dt": 0.025,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.0002602844882841904,
+      "maxIntended": 0.0002602844882841904
+    },
+    {
+      "model": "hh",
+      "dt": 0.05,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.04876928308146811,
+      "maxIntended": 0.09251928284112543
+    },
+    {
+      "model": "hh",
+      "dt": 0.05,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.049806478952920674,
+      "maxIntended": 0.049806478952920674
+    },
+    {
+      "model": "hh",
+      "dt": 0.05,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.0010436254026779945,
+      "maxIntended": 0.0010436254026779945
+    },
+    {
+      "model": "hh",
+      "dt": 0.1,
+      "method": "naive-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.09876928308146793,
+      "maxIntended": 0.1862692825824197
+    },
+    {
+      "model": "hh",
+      "dt": 0.1,
+      "method": "edge-grid",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.09894216531873745,
+      "maxIntended": 0.09894216531873745
+    },
+    {
+      "model": "hh",
+      "dt": 0.1,
+      "method": "edge-event",
+      "counts": {
+        "both-quiet": 40,
+        "both-spike": 160
+      },
+      "flips": 0,
+      "flipAmplitudes": [],
+      "maxLatency": 0.003975580628830411,
+      "maxIntended": 0.003975580628830411
+    }
+  ],
+  "pairs": [
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 7,
+      "tied": 129,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 10,
+      "tied": 126,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 16,
+      "tied": 120,
+      "referenceChanged": 0
+    },
+    {
+      "model": "lif",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 136,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 136,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.025,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.05,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-grid",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    },
+    {
+      "model": "hh",
+      "dtMs": 0.1,
+      "comparison": "naive-grid vs edge-event",
+      "pairedResolved": 200,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 200,
+      "referenceChanged": 0
+    }
+  ]
+}

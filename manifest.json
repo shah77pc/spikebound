@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "project": "Spike Boundary Reliability Atlas",
+  "runtime": "v24.24.0",
+  "commands": [
+    "node --test hh.test.mjs atlas.test.mjs",
+    "node run.mjs",
+    "node chart.mjs",
+    "node market-example.mjs",
+    "inkscape reliability-atlas.svg --export-type=png --export-filename=reliability-atlas.png --export-width=1600"
+  ],
+  "verification": "12 tests passed; deterministic generated outputs match reviewed original hashes; PNG exported from measured SVG; hashes record file identity only",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "a2c2d57910ac63a754193a8bdadb696e73421b3cd7cd8ee4e43d4dacf4c9febc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9823,
+      "sha256": "65f1006c1213a20a8c89e4ab20fd2a84269962b27c592322da06e32db226c53e"
+    },
+    {
+      "path": "atlas.mjs",
+      "bytes": 7042,
+      "sha256": "0545ee46080ec49c9c5c51ec35588b6e7348a433d05795644ff14a825e80b301"
+    },
+    {
+      "path": "atlas.test.mjs",
+      "bytes": 2324,
+      "sha256": "05052532b1ee94a055d1c0482ba50fa76ea615d6a672dfe42d6d31e47259e34a"
+    },
+    {
+      "path": "chart.mjs",
+      "bytes": 3772,
+      "sha256": "24c7073099ddf8790acddd7d6588da7be20b1168251e134c9967773554251a1e"
+    },
+    {
+      "path": "hh.mjs",
+      "bytes": 6177,
+      "sha256": "f0d766c9662d689945312b991350f9c5ee612a1a8ce1a86eb584df192bc1a32c"
+    },
+    {
+      "path": "hh.test.mjs",
+      "bytes": 4224,
+      "sha256": "9565aba0f8441f715c546f378c4b1753d270b495d89195764ae5ff5b7429f1e7"
+    },
+    {
+      "path": "market-example.csv",
+      "bytes": 1380,
+      "sha256": "b0053ad7f23c17789693337c2dfe4f58979488af58eba9c5b39e697ae6b65c29"
+    },
+    {
+      "path": "market-example.json",
+      "bytes": 6845,
+      "sha256": "0acb239e1695d2114e13e015d9c8f72853ee728a8cfeebdb1c45addf6eb091ec"
+    },
+    {
+      "path": "market-example.mjs",
+      "bytes": 1595,
+      "sha256": "0f37015dd8906a2af36e61215a35e30355e87c200eaa89294b9a7512321b04de"
+    },
+    {
+      "path": "measurements.csv",
+      "bytes": 483871,
+      "sha256": "54d16b84ffe404b286045f3f667eb8c861227525b87a2f0f1f9dd3d5ff0fe673"
+    },
+    {
+      "path": "references.csv",
+      "bytes": 52228,
+      "sha256": "5b3b1390b1bb0f1548cdd9c599e7d8567ca8b8bdef6ee4dbe6bb6b9136d10989"
+    },
+    {
+      "path": "reliability-atlas.png",
+      "bytes": 196301,
+      "sha256": "99ddc74a3def77f369fab4b7e2578c7a4d8f473466cf250af953edaed3867b5b"
+    },
+    {
+      "path": "reliability-atlas.svg",
+      "bytes": 10313,
+      "sha256": "c7e109826870d5075259a032876f8110b14522f1be0a3927e941fc62e9559410"
+    },
+    {
+      "path": "run-output.json",
+      "bytes": 8175,
+      "sha256": "0a3cd8f233aabcae610cd7ad9b35c328bb2743b34bedb36911f86b85ba63604a"
+    },
+    {
+      "path": "run.mjs",
+      "bytes": 5322,
+      "sha256": "d98899ef724a9dc2a6a65b1456047469e85225f2fa1283868c09eef6f89892ea"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 15588,
+      "sha256": "c18eadb0bb8fa7e2e957e8341b7858863b104e942d1419af5aab9b9459f73a5f"
+    }
+  ]
+}

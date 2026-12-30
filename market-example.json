@@ -1,0 +1,278 @@
+{
+  "purpose": "Artificial quote-event threshold detector; not a forecast, live price, strategy or trading performance evaluation.",
+  "artificialQuotes": [
+    {
+      "timeMs": 0,
+      "ticks": 100000
+    },
+    {
+      "timeMs": 4,
+      "ticks": 100010
+    },
+    {
+      "timeMs": 8,
+      "ticks": 100000
+    }
+  ],
+  "gain": 0.455,
+  "amplitude": 4.55,
+  "dtMs": 0.1,
+  "pulseDurationMs": 4,
+  "referenceLatencyMs": 3.999856423435389,
+  "summary": {
+    "naive-grid": {
+      "alerts": 8,
+      "total": 8
+    },
+    "edge-grid": {
+      "alerts": 1,
+      "total": 8
+    },
+    "edge-event": {
+      "alerts": 8,
+      "total": 8
+    }
+  },
+  "rows": [
+    {
+      "phase": 0,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 4,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 4,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.9998564234353857,
+      "deliveredAlertLatencyMs": 3.9998564234353857,
+      "status": "ok"
+    },
+    {
+      "phase": 0.125,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.08750000000000001,
+      "intendedAlertLatencyMs": 4.0875,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0.125,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.125,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.9998564234353844,
+      "deliveredAlertLatencyMs": 3.9998564234353844,
+      "status": "ok"
+    },
+    {
+      "phase": 0.25,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.07500000000000001,
+      "intendedAlertLatencyMs": 4.075,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0.25,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.25,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.999856423435384,
+      "deliveredAlertLatencyMs": 3.999856423435384,
+      "status": "ok"
+    },
+    {
+      "phase": 0.375,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.0625,
+      "intendedAlertLatencyMs": 4.062500000000001,
+      "deliveredAlertLatencyMs": 4.000000000000001,
+      "status": "ok"
+    },
+    {
+      "phase": 0.375,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.375,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.9998564234353835,
+      "deliveredAlertLatencyMs": 3.9998564234353835,
+      "status": "ok"
+    },
+    {
+      "phase": 0.5,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.05,
+      "intendedAlertLatencyMs": 4.050000000000001,
+      "deliveredAlertLatencyMs": 4.000000000000001,
+      "status": "ok"
+    },
+    {
+      "phase": 0.5,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.5,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.999856423435393,
+      "deliveredAlertLatencyMs": 3.999856423435393,
+      "status": "ok"
+    },
+    {
+      "phase": 0.625,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.037500000000000006,
+      "intendedAlertLatencyMs": 4.0375000000000005,
+      "deliveredAlertLatencyMs": 4.000000000000001,
+      "status": "ok"
+    },
+    {
+      "phase": 0.625,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.625,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.999856423435387,
+      "deliveredAlertLatencyMs": 3.999856423435387,
+      "status": "ok"
+    },
+    {
+      "phase": 0.75,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.025,
+      "intendedAlertLatencyMs": 4.025,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0.75,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.75,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.999856423435391,
+      "deliveredAlertLatencyMs": 3.999856423435391,
+      "status": "ok"
+    },
+    {
+      "phase": 0.875,
+      "method": "naive-grid",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0.0125,
+      "intendedAlertLatencyMs": 4.0125,
+      "deliveredAlertLatencyMs": 4,
+      "status": "ok"
+    },
+    {
+      "phase": 0.875,
+      "method": "edge-grid",
+      "amplitude": 4.55,
+      "alert": false,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": null,
+      "deliveredAlertLatencyMs": null,
+      "status": "ok"
+    },
+    {
+      "phase": 0.875,
+      "method": "edge-event",
+      "amplitude": 4.55,
+      "alert": true,
+      "deliveredStartOffsetMs": 0,
+      "intendedAlertLatencyMs": 3.999856423435385,
+      "deliveredAlertLatencyMs": 3.999856423435385,
+      "status": "ok"
+    }
+  ]
+}
