@@ -2,24 +2,11 @@
 
 Can the phase of a synthetic pulse relative to a numerical time grid change a neuron's first-spike decision? This atlas tests that question by separating pulse-edge scheduling from event detection in leaky integrate-and-fire (LIF) and Hodgkin–Huxley (HH) models.
 
-![Measured reliability atlas: LIF misses by method and HH first-spike latency error](reliability-atlas.png)
+![Two-panel reliability atlas: LIF missed spikes and HH timing error](docs/presentation/reliability-atlas.svg)
 
-The [SVG](reliability-atlas.svg) is generated from measured `summary.json` by `chart.mjs`; the PNG is a 1600 px Inkscape export of that SVG.
+The left panel counts missed LIF spikes among 136 cases per method and step. The right panel shows maximum absolute HH first-spike latency error in milliseconds relative to **delivered** pulse onset, **only where both candidate and reference spiked**. HH had no classification disagreements on this grid. The [original SVG](reliability-atlas.svg) and [PNG](reliability-atlas.png) remain available; the new chart is generated from `summary.json` by [its source](docs/presentation/chart.mjs).
 
-## Run
-
-Node.js 24.24.0 was used for the reported results. The code uses only the JavaScript standard library.
-
-```sh
-node --test hh.test.mjs atlas.test.mjs
-node run.mjs
-node chart.mjs
-node market-example.mjs
-```
-
-`run.mjs` writes case-level `measurements.csv`, reference-level `references.csv`, and `summary.json`. `manifest.json` records file hashes. The package is MIT licensed; the cited research and linked projects retain their own rights.
-
-## Method
+## Classification boundary and event localization
 
 `atlas.mjs` declares the fixed design used for this benchmark: 17 LIF and 25 HH amplitudes, eight onset-grid phases, three nominal steps (0.025, 0.05, 0.1 ms), and three methods. Every stimulus is a 4 ms rectangular current pulse; detection covers 18 ms from its delivered onset. Zero, low and high amplitudes are included.
 
@@ -33,7 +20,7 @@ The nominal grid begins a fraction of a step before the intended pulse onset. Na
 
 The LIF reference is its analytic first-crossing time. The HH reference uses a separately implemented fourth-order three-eighths Runge–Kutta rule at 0.003125 and 0.0015625 ms, matching the delivered-onset prelude and localizing the crossing. A reference is resolved when classifications agree and spike times differ by at most 0.01 ms. Unresolved references and failed integrations are accounted for separately. This is a converged numerical reference for the chosen equations, not a physiological measurement.
 
-## Measured result
+## Measured atlas
 
 The run produced **3,024 deterministic cases** and **714 matched reference configurations**, with no unresolved references or failed candidate integrations. The largest nested HH reference latency difference was about 0.00000309 ms. Each LIF method and step has 136 cases; each HH method and step has 200.
 
@@ -52,9 +39,22 @@ At 0.1 ms, the worst HH absolute latency errors relative to delivered onset, con
 
 These are deterministic first-event outcomes for the stated models, amplitudes, pulse, and observation window. They do not measure biological fidelity or establish behavior for other thresholds, waveforms, initial states, or long post-spike trajectories.
 
-## Synthetic quote-event example
+## Timestamp example
 
 `market-example.mjs` maps simulated quote levels 100000 → 100010 → 100000 to an illustrative LIF threshold alert. An arbitrary gain of 0.455 places the +10 tick pulse near the measured LIF boundary. At 0.1 ms across eight onset phases, naive grid and edge event each yield 8/8 alerts; edge grid yields 1/8. The inputs and outputs are in `market-example.json` and `market-example.csv`. This example tests timestamp sensitivity, not market prediction or investment performance.
+
+## Run
+
+Node.js 24.24.0 was used for the reported results. The code uses only the JavaScript standard library.
+
+```sh
+node --test hh.test.mjs atlas.test.mjs
+node run.mjs
+node chart.mjs
+node market-example.mjs
+```
+
+`run.mjs` writes case-level `measurements.csv`, reference-level `references.csv`, and `summary.json`. `manifest.json` records file hashes. The package is MIT licensed; the cited research and linked projects retain their own rights.
 
 ## Background
 

@@ -7,25 +7,11 @@
     "node run.mjs",
     "node chart.mjs",
     "node market-example.mjs",
-    "inkscape reliability-atlas.svg --export-type=png --export-filename=reliability-atlas.png --export-width=1600"
+    "inkscape reliability-atlas.svg --export-type=png --export-filename=reliability-atlas.png --export-width=1600",
+    "node docs/presentation/chart.mjs"
   ],
-  "verification": "12 tests passed; deterministic generated outputs match reviewed original hashes; PNG exported from measured SVG; hashes record file identity only",
+  "verification": "12 prior tests passed; deterministic generated outputs match reviewed original hashes; original PNG exported from measured SVG; presentation SVG derives from summary.json; hashes record file identity only",
   "files": [
-    {
-      "path": "LICENSE",
-      "bytes": 1065,
-      "sha256": "a2c2d57910ac63a754193a8bdadb696e73421b3cd7cd8ee4e43d4dacf4c9febc"
-    },
-    {
-      "path": "PROVENANCE.md",
-      "bytes": 659,
-      "sha256": "ec74b6f9ccbaceb3de0793dbdb871a546bc219e6ba7bc0ca2a2bc12e406c5567"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5762,
-      "sha256": "97de00e7212c4b687e78ec9db4b3a7ec606e6a0279ca36848e6799ffa7947805"
-    },
     {
       "path": "atlas.mjs",
       "bytes": 7042,
@@ -42,6 +28,16 @@
       "sha256": "24c7073099ddf8790acddd7d6588da7be20b1168251e134c9967773554251a1e"
     },
     {
+      "path": "docs/presentation/chart.mjs",
+      "bytes": 3515,
+      "sha256": "8fb3f08e200b11ed5d9d9284b08da44c61a64d3fdef08cacabc445bb48d1c0b1"
+    },
+    {
+      "path": "docs/presentation/reliability-atlas.svg",
+      "bytes": 8696,
+      "sha256": "112237accdb7bdfaac35f999829c3f0bc4a3c9867f68431d52005141f8cc7ccd"
+    },
+    {
       "path": "hh.mjs",
       "bytes": 6177,
       "sha256": "f0d766c9662d689945312b991350f9c5ee612a1a8ce1a86eb584df192bc1a32c"
@@ -50,6 +46,11 @@
       "path": "hh.test.mjs",
       "bytes": 4224,
       "sha256": "9565aba0f8441f715c546f378c4b1753d270b495d89195764ae5ff5b7429f1e7"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "a2c2d57910ac63a754193a8bdadb696e73421b3cd7cd8ee4e43d4dacf4c9febc"
     },
     {
       "path": "market-example.csv",
@@ -70,6 +71,16 @@
       "path": "measurements.csv",
       "bytes": 483871,
       "sha256": "54d16b84ffe404b286045f3f667eb8c861227525b87a2f0f1f9dd3d5ff0fe673"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 659,
+      "sha256": "ec74b6f9ccbaceb3de0793dbdb871a546bc219e6ba7bc0ca2a2bc12e406c5567"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6142,
+      "sha256": "3949efe67fc1c1ad5804ef90081f724b3595baca7316e6e8b90d390ed099906c"
     },
     {
       "path": "references.csv",

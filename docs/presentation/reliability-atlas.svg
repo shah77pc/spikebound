@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc"><title id="title">Spike boundary reliability atlas</title><desc id="desc">Left: LIF edge-grid missed-spike cases, 7, 10, and 16 of 136 by timestep; naive-grid and edge-event have zero. Right: HH maximum absolute delivered-onset latency error for cases in which candidate and reference both spiked; no HH classification disagreements occurred.</desc><rect width="1200" height="690" fill="#f6f5f1"/>
+<text x="52" y="62" font-family="Arial,sans-serif" font-size="32" fill="#182631" text-anchor="start" font-weight="bold">Spike Boundary Reliability Atlas</text>
+<text x="52" y="92" font-family="Arial,sans-serif" font-size="16" fill="#23303b" text-anchor="start" font-weight="normal">Measured first-event outcomes • 3,024 synthetic cases • 714 reference configurations</text>
+<text x="52" y="146" font-family="Arial,sans-serif" font-size="23" fill="#182631" text-anchor="start" font-weight="bold">A  LIF classification</text>
+<text x="628" y="146" font-family="Arial,sans-serif" font-size="23" fill="#182631" text-anchor="start" font-weight="bold">B  HH event timing</text>
+<text x="52" y="174" font-family="Arial,sans-serif" font-size="14" fill="#23303b" text-anchor="start" font-weight="normal">Missed spikes per method and nominal step; 136 cases each</text>
+<text x="628" y="174" font-family="Arial,sans-serif" font-size="14" fill="#23303b" text-anchor="start" font-weight="normal">Maximum absolute latency error (ms), delivered onset</text>
+<text x="628" y="195" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="start" font-weight="normal">Only cases where candidate and reference both spiked</text>
+<path d="M105 495 L530 495" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="92" y="500" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0</text>
+<path d="M105 435 L530 435" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="92" y="440" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">4</text>
+<path d="M105 375 L530 375" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="92" y="380" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">8</text>
+<path d="M105 315 L530 315" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="92" y="320" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">12</text>
+<path d="M105 255 L530 255" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="92" y="260" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">16</text>
+<text x="52" y="231" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="start" font-weight="normal">missed cases</text>
+<text x="160" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.025 ms</text>
+<rect x="118" y="495" width="22" height="2" fill="#306c9b"/>
+<text x="129" y="487" font-family="Arial,sans-serif" font-size="12" fill="#306c9b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="149" y="390" width="22" height="105" fill="#bc5d35"/>
+<text x="160" y="382" font-family="Arial,sans-serif" font-size="12" fill="#bc5d35" text-anchor="middle" font-weight="bold">7</text>
+<rect x="180" y="495" width="22" height="2" fill="#24816d"/>
+<text x="191" y="487" font-family="Arial,sans-serif" font-size="12" fill="#24816d" text-anchor="middle" font-weight="bold">0</text>
+<text x="325" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.05 ms</text>
+<rect x="283" y="495" width="22" height="2" fill="#306c9b"/>
+<text x="294" y="487" font-family="Arial,sans-serif" font-size="12" fill="#306c9b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="314" y="345" width="22" height="150" fill="#bc5d35"/>
+<text x="325" y="337" font-family="Arial,sans-serif" font-size="12" fill="#bc5d35" text-anchor="middle" font-weight="bold">10</text>
+<rect x="345" y="495" width="22" height="2" fill="#24816d"/>
+<text x="356" y="487" font-family="Arial,sans-serif" font-size="12" fill="#24816d" text-anchor="middle" font-weight="bold">0</text>
+<text x="490" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.1 ms</text>
+<rect x="448" y="495" width="22" height="2" fill="#306c9b"/>
+<text x="459" y="487" font-family="Arial,sans-serif" font-size="12" fill="#306c9b" text-anchor="middle" font-weight="bold">0</text>
+<rect x="479" y="255" width="22" height="240" fill="#bc5d35"/>
+<text x="490" y="247" font-family="Arial,sans-serif" font-size="12" fill="#bc5d35" text-anchor="middle" font-weight="bold">16</text>
+<rect x="510" y="495" width="22" height="2" fill="#24816d"/>
+<text x="521" y="487" font-family="Arial,sans-serif" font-size="12" fill="#24816d" text-anchor="middle" font-weight="bold">0</text>
+<path d="M687 495 L1110 495" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="674" y="500" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0.000</text>
+<path d="M687 435 L1110 435" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="674" y="440" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0.025</text>
+<path d="M687 375 L1110 375" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="674" y="380" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0.050</text>
+<path d="M687 315 L1110 315" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="674" y="320" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0.075</text>
+<path d="M687 255 L1110 255" stroke="#a6afb5" stroke-width="1" fill="none"/>
+<text x="674" y="260" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="end" font-weight="normal">0.100</text>
+<text x="628" y="231" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="start" font-weight="normal">error (ms)</text>
+<path d="M745 437.95372060447687 L900 377.95372060447653 L1055 257.953720604477" stroke="#306c9b" stroke-width="3" fill="none"/>
+<circle cx="745" cy="437.95372060447687" r="5" fill="#306c9b"/>
+<circle cx="900" cy="377.95372060447653" r="5" fill="#306c9b"/>
+<circle cx="1055" cy="257.953720604477" r="5" fill="#306c9b"/>
+<path d="M745 435.4644505129902 L900 375.46445051299037 L1055 257.5388032350301" stroke="#bc5d35" stroke-width="3" fill="none"/>
+<circle cx="745" cy="435.4644505129902" r="5" fill="#bc5d35"/>
+<circle cx="900" cy="375.46445051299037" r="5" fill="#bc5d35"/>
+<circle cx="1055" cy="257.5388032350301" r="5" fill="#bc5d35"/>
+<path d="M745 494.3753172281179 L900 492.4952990335728 L1055 485.45860649080703" stroke="#24816d" stroke-width="3" fill="none"/>
+<circle cx="745" cy="494.3753172281179" r="5" fill="#24816d"/>
+<circle cx="900" cy="492.4952990335728" r="5" fill="#24816d"/>
+<circle cx="1055" cy="485.45860649080703" r="5" fill="#24816d"/>
+<text x="745" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.025 ms</text>
+<text x="900" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.05 ms</text>
+<text x="1055" y="536" font-family="Arial,sans-serif" font-size="15" fill="#23303b" text-anchor="middle" font-weight="normal">0.1 ms</text>
+<circle cx="80" cy="598" r="6" fill="#306c9b"/>
+<text x="92" y="603" font-family="Arial,sans-serif" font-size="14" fill="#23303b" text-anchor="start" font-weight="normal">naive-grid</text>
+<circle cx="265" cy="598" r="6" fill="#bc5d35"/>
+<text x="277" y="603" font-family="Arial,sans-serif" font-size="14" fill="#23303b" text-anchor="start" font-weight="normal">edge-grid</text>
+<circle cx="450" cy="598" r="6" fill="#24816d"/>
+<text x="462" y="603" font-family="Arial,sans-serif" font-size="14" fill="#23303b" text-anchor="start" font-weight="normal">edge-event</text>
+<text x="52" y="647" font-family="Arial,sans-serif" font-size="16" fill="#182631" text-anchor="start" font-weight="bold">LIF edge-grid misses: 7, 10, 16. HH classifications: 0 disagreements across tested grid.</text>
+<text x="52" y="670" font-family="Arial,sans-serif" font-size="13" fill="#536675" text-anchor="start" font-weight="normal">Source: summary.json; exact case and reference records: measurements.csv, references.csv.</text>
+</svg>
