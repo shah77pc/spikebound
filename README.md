@@ -1,14 +1,14 @@
 # Spike Boundary Reliability Atlas
 
-I built this numerical diagnostic to ask a narrow question: if the same synthetic pulse falls at different phases of a numerical time grid, can a simulator change its first-spike decision? This project separates stimulus-edge timing from threshold-event localization, instead of simply comparing neuron traces. It was implemented with AI assistance under human direction. It is a numerical diagnostic, not a physiological validation.
+Can the phase of a synthetic pulse relative to a numerical time grid change a neuron's first-spike decision? This atlas tests that question by separating pulse-edge scheduling from event detection in leaky integrate-and-fire (LIF) and Hodgkin–Huxley (HH) models. I built it with AI assistance under human direction.
 
-![Measured reliability atlas: exact localization resolves LIF misses; HH classification unchanged on the tested grid](reliability-atlas.png)
+![Measured reliability atlas: LIF misses by method and HH first-spike latency error](reliability-atlas.png)
 
-The PNG is exported from the measured `reliability-atlas.svg` with Inkscape at 1600 px width; `chart.mjs` regenerates the SVG from `summary.json`.
+The [SVG](reliability-atlas.svg) is generated from measured `summary.json` by `chart.mjs`; the PNG is a 1600 px Inkscape export of that SVG.
 
-## Reproduce
+## Run
 
-Node.js 24.24.0 was used on the cloud CPU. Only standard-library JavaScript is required; no installation or external service is needed. Run from this directory:
+Node.js 24.24.0 was used for the reported results. The code uses only the JavaScript standard library.
 
 ```sh
 node --test hh.test.mjs atlas.test.mjs
@@ -17,27 +17,27 @@ node chart.mjs
 node market-example.mjs
 ```
 
-The CSVs, summary and SVG come from the executed synthetic numerical experiment. `manifest.json` records file hashes. This original package is released under the MIT License (see `LICENSE`); cited papers and linked third-party projects retain their own rights. `hh.mjs` and `hh.test.mjs` are byte-identical to the original AI-assisted Voltage Twins numerical module/tests created in the same project session; this atlas is a distinct new first-event timing diagnostic built on that core.
+`run.mjs` writes case-level `measurements.csv`, reference-level `references.csv`, and `summary.json`. `manifest.json` records file hashes. The package is MIT licensed; the cited research and linked projects retain their own rights. The HH core and tests (`hh.mjs`, `hh.test.mjs`) are byte-identical to the AI-assisted Voltage Twins module and tests created in the same project session.
 
-## Protocol and evidence
+## Method
 
-`atlas.mjs` declares the fixed design used for this benchmark: 17 LIF and 25 HH amplitudes (including zero, low and high controls), 8 onset-grid phases (0, 1/8, …, 7/8 step), 3 nominal steps (0.025, 0.05, 0.1 ms) and 3 detection methods. Each stimulus is a 4 ms rectangular current pulse. The first event is observed for 18 ms relative to the *delivered* pulse onset. This bounded single-neuron experiment measures only the first event; it does not estimate a biological threshold.
+`atlas.mjs` declares the fixed design used for this benchmark: 17 LIF and 25 HH amplitudes, eight onset-grid phases, three nominal steps (0.025, 0.05, 0.1 ms), and three methods. Every stimulus is a 4 ms rectangular current pulse; detection covers 18 ms from its delivered onset. Zero, low and high amplitudes are included.
 
 | Method | Pulse edges | First event |
 | --- | --- | --- |
-| `naive-grid` | Sampled at grid interval starts; translates both pulse edges by the same delay because pulse duration is a multiple of each dt | At grid endpoint |
-| `edge-grid` | Exactly split numerical steps at pulse boundaries | Only at nominal grid endpoint |
-| `edge-event` | Same exact pulse-edge split | Analytic LIF crossing inside a segment; linear crossing interpolation for HH between segment endpoints |
+| `naive-grid` | Sample at grid interval starts | Grid endpoint |
+| `edge-grid` | Split steps at pulse boundaries | Nominal grid endpoint |
+| `edge-event` | Split steps at pulse boundaries | Analytic LIF crossing within a segment; linear HH crossing interpolation |
 
-The intended pulse begins at relative time zero. The numerical grid begins a fraction of a step before it; LIF starts at rest, and HH starts from a settled zero-input state. The naive method's delivered onset may be delayed by a fraction of dt, but its delivered duration remains exactly 4 ms. I measure latency relative to both the intended and delivered onset so a shifted waveform is not mistaken for integration error. The current density scale is µA/cm²; absolute simulation voltages are mV and time is ms. The LIF parameters are illustrative (rest −65 mV, threshold −50 mV, leak 0.1 mS/cm², capacitance 1 µF/cm²). The HH parameters use the classical convention from the separate `hh.mjs`; spike detection is an upward zero-mV crossing. 
+The nominal grid begins a fraction of a step before the intended pulse onset. Naive sampling can delay both edges, while preserving the 4 ms delivered duration on this grid. Latencies are recorded relative to both intended and delivered onset. LIF starts at rest (−65 mV) with a −50 mV threshold, 0.1 mS/cm² leak and 1 µF/cm² capacitance. HH starts from a settled zero-input state; an upward zero-mV crossing marks its first spike. Current density is in µA/cm² and time in ms.
 
-The reference for LIF is an analytic first-crossing time for this rectangular stimulus, with no reset needed before the first event. The reference for HH uses a separately implemented fourth-order **three-eighths RK rule** (same rate equations and ionic slope, not the candidate's classic RK4 stepping routine) at 0.003125 and 0.0015625 ms, with matching delivered-onset prelude and explicit event localization. Reference classification must agree and spike latency differ by at most 0.01 ms to be labeled resolved. This is a converged numerical comparison, not an exact or independently physiological reference. Out-of-domain or non-finite integrations and unresolved references are reported separately. Classification concerns the first detected spike within the finite observation window.
+The LIF reference is its analytic first-crossing time. The HH reference uses a separately implemented fourth-order three-eighths Runge–Kutta rule at 0.003125 and 0.0015625 ms, matching the delivered-onset prelude and localizing the crossing. A reference is resolved when classifications agree and spike times differ by at most 0.01 ms. Unresolved references and failed integrations are accounted for separately. This is a converged numerical reference for the chosen equations, not a physiological measurement.
 
-## Actual results
+## Measured result
 
-**3,024 cases, 714 matched reference configurations, no unresolved references or failed candidate integrations on this grid.** The largest nested HH fine-reference latency difference was approximately 0.00000309 ms. All observed first-event timing errors below compare against the relevant model reference, not against measured neurons.
+The run produced **3,024 deterministic cases** and **714 matched reference configurations**, with no unresolved references or failed candidate integrations. The largest nested HH reference latency difference was about 0.00000309 ms. Each LIF method and step has 136 cases; each HH method and step has 200.
 
-| Model and dt | `naive-grid` missed | `edge-grid` missed | `edge-event` missed |
+| Model and step | `naive-grid` missed | `edge-grid` missed | `edge-event` missed |
 | --- | ---: | ---: | ---: |
 | LIF 0.025 ms | 0 | 7 | 0 |
 | LIF 0.05 ms | 0 | 10 | 0 |
@@ -46,26 +46,16 @@ The reference for LIF is an analytic first-crossing time for this rectangular st
 | HH 0.05 ms | 0 | 0 | 0 |
 | HH 0.1 ms | 0 | 0 | 0 |
 
-No false-spike cases were observed. Each LIF method/timestep contains 136 cases, each HH method/timestep 200. LIF edge-grid classification varied with phase at amplitude 4.55 for 0.025 ms; 4.55 and 4.56 for 0.05 ms; and 4.55, 4.56 and 4.57 for 0.1 ms. All 33 misses are near the pulse-ending threshold: the voltage can exceed threshold briefly before the pulse ends, then fall below threshold before the nominal grid sample. Aligned edges plus analytic event localization eliminated these misses on the declared LIF grid. Naive sampling shifted the pulse but did not lose LIF classification on this finite phase/duration-aligned design, so the result is **not** that edge alignment alone improves reliability.
+No false spikes were observed. The 33 LIF misses occur near the pulse-ending threshold: voltage can cross the threshold and fall back before a nominal grid sample. Analytic event localization recovered all 33 on this grid. Naive sampling shifted the pulse but produced no LIF classification misses here, so edge alignment alone did not improve classification. HH classification did not differ among methods on the tested grid.
 
-At 0.1 ms, the worst HH absolute latency error conditional on candidate and reference both spiking was 0.098769 ms (naive grid relative to delivered onset), 0.098942 ms (edge grid) and 0.003976 ms (edge event). Relative to intended onset, naive error reached 0.186269 ms. For LIF the localized timing error was at most approximately 1.91e−14 ms across the grid, consistent with floating-point arithmetic; HH localization was approximate, and it did not improve classification because there were no observed HH classification disagreements here. Within-phase spreads and paired per-condition disagreement counts are in `summary.json`; they describe a deterministic sensitivity grid, not independent replicates, confidence intervals or statistical significance.
+At 0.1 ms, the worst HH absolute latency errors relative to delivered onset, conditional on both candidate and reference spiking, were 0.098769 ms for naive grid, 0.098942 ms for edge grid, and 0.003976 ms for edge event. The naive method's worst error relative to intended onset was 0.186269 ms. Localized LIF error was at most about 1.91e−14 ms. `summary.json` also gives phase spreads and paired disagreements.
 
-The result is a controlled illustration of the distinction between an integration method, a pulse scheduler and an event detector. It is not a guarantee outside these parameter ranges. Short pulses, different initial states, thresholds, observation windows, stiff trajectories, fractional-duration pulses and different equation conventions may change the result. HH validation covers only the chosen model and first event; earlier termination means these tests do not validate long post-spike trajectories. 
+These are deterministic first-event outcomes for the stated models, amplitudes, pulse, and observation window. They do not measure biological fidelity or establish behavior for other thresholds, waveforms, initial states, or long post-spike trajectories.
 
-## Separate synthetic quote-event illustration
+## Synthetic quote-event example
 
-`market-example.mjs` maps a synthetic quote movement of +10 integer ticks to an illustrative LIF pulse via an arbitrary gain (0.455). The simulated quote levels are 100000 → 100010 → 100000. This is a toy threshold alert, not a predictive model. The gain was deliberately selected to place the pulse near the studied LIF boundary. At 0.1 ms across eight onset phases, naive grid and edge-event methods each gave 8/8 alerts; edge-grid-only gave 1/8. The same timestamp/grid reliability phenomenon can affect an abstract alert detector. The simulated inputs and outputs are in `market-example.json` and `market-example.csv`; they do not evaluate market prediction or investment performance.
+`market-example.mjs` maps simulated quote levels 100000 → 100010 → 100000 to an illustrative LIF threshold alert. An arbitrary gain of 0.455 places the +10 tick pulse near the measured LIF boundary. At 0.1 ms across eight onset phases, naive grid and edge event each yield 8/8 alerts; edge grid yields 1/8. The inputs and outputs are in `market-example.json` and `market-example.csv`. This example tests timestamp sensitivity, not market prediction or investment performance.
 
-## Files
+## Background
 
-- `atlas.mjs`, `hh.mjs`: numerical experiment and reusable classical HH implementation.
-- `atlas.test.mjs`, `hh.test.mjs`: deterministic numerical and validation tests.
-- `run.mjs`: data generation; `measurements.csv` case-level outcomes, `references.csv` reference outcomes, `summary.json` condition/paired results.
-- `chart.mjs`, `reliability-atlas.svg`, `reliability-atlas.png`: measured chart renderer, figure and PNG export.
-- `market-example.mjs`, `market-example.json`, `market-example.csv`: separate synthetic quote-event demonstration.
-- `manifest.json`: exact artifact hashes and verification context.
-- `LICENSE`: MIT license for this original package.
-
-## Prior work and scope
-
-Numerical sensitivity of HH action-potential latency near threshold was studied decades ago: [On numerical integration of the Hodgkin and Huxley equations for a membrane action potential (1974)](https://doi.org/10.1016/0022-5193(74)90054-X). Exact subthreshold integration with off-grid spike localization is established in [Morrison et al. (2007)](https://doi.org/10.1162/neco.2007.19.1.47) and [Hanuschkin et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965048/). The HH equation background is [Hodgkin & Huxley (1952)](https://doi.org/10.1113/jphysiol.1952.sp004764); see also the [LIF introduction](https://neuronaldynamics.epfl.ch/online/Ch1.S3.html) and [HH introduction](https://neuronaldynamics.epfl.ch/online/Ch2.S2.html). A public implementation already provides LIF/HH comparisons, threshold localization and time-step convergence ([neuron-dynamics](https://github.com/nimaazamii/neuron-dynamics)). This project does not copy code or claim novelty for those methods. Its specific contribution is the small reproducible phase-and-boundary classification atlas, with separated scheduler/event detector and explicit failure accounting.
+Numerical sensitivity of HH spike latency near threshold was studied in [a 1974 integration study](https://doi.org/10.1016/0022-5193(74)90054-X). Off-grid spike localization appears in [Morrison et al. (2007)](https://doi.org/10.1162/neco.2007.19.1.47) and [Hanuschkin et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965048/). For model equations, see [Hodgkin and Huxley (1952)](https://doi.org/10.1113/jphysiol.1952.sp004764) and the [LIF](https://neuronaldynamics.epfl.ch/online/Ch1.S3.html) and [HH](https://neuronaldynamics.epfl.ch/online/Ch2.S2.html) introductions. [neuron-dynamics](https://github.com/nimaazamii/neuron-dynamics) also implements LIF/HH comparisons and convergence checks. This atlas contributes a reproducible phase-and-boundary classification grid with separate scheduler and detector choices and explicit failure accounting.
