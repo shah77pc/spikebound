@@ -18,6 +18,25 @@ The left panel counts missed LIF spikes among 136 cases per method and step. The
 
 The nominal grid begins a fraction of a step before the intended pulse onset. Naive sampling can delay both edges, while preserving the 4 ms delivered duration on this grid. Latencies are recorded relative to both intended and delivered onset. LIF starts at rest (−65 mV) with a −50 mV threshold, 0.1 mS/cm² leak and 1 µF/cm² capacitance. HH starts from a settled zero-input state; an upward zero-mV crossing marks its first spike. Current density is in µA/cm² and time in ms.
 
+### Analytic LIF pulse boundary
+
+For the LIF model starting at rest under a constant pulse, let $V_\infty=V_\mathrm{rest}+I/g$. Its voltage is
+
+$$
+V(t)=V_\infty+(V_\mathrm{rest}-V_\infty)e^{-gt/C}.
+$$
+
+A first crossing by the 4 ms pulse end requires
+
+$$
+I\geq I_\min=
+\frac{g(V_\mathrm{th}-V_\mathrm{rest})}
+{1-e^{-g(4\,\mathrm{ms})/C}}
+\approx 4.549867\;\mu\mathrm{A}/\mathrm{cm}^{2}.
+$$
+
+At the tested amplitude 4.55 µA/cm², the analytic crossing occurs about 0.000144 ms before the pulse ends. A grid-endpoint detector can miss it when voltage falls below threshold before its next sample. The measured misses by step are shown in the measured atlas table.
+
 The LIF reference is its analytic first-crossing time. The HH reference uses a separately implemented fourth-order three-eighths Runge–Kutta rule at 0.003125 and 0.0015625 ms, matching the delivered-onset prelude and localizing the crossing. A reference is resolved when classifications agree and spike times differ by at most 0.01 ms. Unresolved references and failed integrations are accounted for separately. This is a converged numerical reference for the chosen equations, not a physiological measurement.
 
 ## Measured atlas
