@@ -1,6 +1,6 @@
 # Spike Boundary Reliability Atlas
 
-Can the phase of a synthetic pulse relative to a numerical time grid change a neuron's first-spike decision? This atlas tests that question by separating pulse-edge scheduling from event detection in leaky integrate-and-fire (LIF) and Hodgkin–Huxley (HH) models. I built it with AI assistance under human direction.
+Can the phase of a synthetic pulse relative to a numerical time grid change a neuron's first-spike decision? This atlas tests that question by separating pulse-edge scheduling from event detection in leaky integrate-and-fire (LIF) and Hodgkin–Huxley (HH) models.
 
 ![Measured reliability atlas: LIF misses by method and HH first-spike latency error](reliability-atlas.png)
 
@@ -17,7 +17,7 @@ node chart.mjs
 node market-example.mjs
 ```
 
-`run.mjs` writes case-level `measurements.csv`, reference-level `references.csv`, and `summary.json`. `manifest.json` records file hashes. The package is MIT licensed; the cited research and linked projects retain their own rights. The HH core and tests (`hh.mjs`, `hh.test.mjs`) are byte-identical to the AI-assisted Voltage Twins module and tests created in the same project session.
+`run.mjs` writes case-level `measurements.csv`, reference-level `references.csv`, and `summary.json`. `manifest.json` records file hashes. The package is MIT licensed; the cited research and linked projects retain their own rights.
 
 ## Method
 

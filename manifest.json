@@ -17,9 +17,14 @@
       "sha256": "a2c2d57910ac63a754193a8bdadb696e73421b3cd7cd8ee4e43d4dacf4c9febc"
     },
     {
+      "path": "PROVENANCE.md",
+      "bytes": 659,
+      "sha256": "ec74b6f9ccbaceb3de0793dbdb871a546bc219e6ba7bc0ca2a2bc12e406c5567"
+    },
+    {
       "path": "README.md",
-      "bytes": 5969,
-      "sha256": "39ebc0d9a12a7906c0e7028ab26012239687c0940619a1804146a20e58a83770"
+      "bytes": 5762,
+      "sha256": "97de00e7212c4b687e78ec9db4b3a7ec606e6a0279ca36848e6799ffa7947805"
     },
     {
       "path": "atlas.mjs",
